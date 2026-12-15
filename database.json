@@ -7,7 +7,9 @@
     {
       "username": "projetmybot",
       "tokenEnc": "b0d48057ed4258af31b33280:3a0271b1a089cd49a5865e436819201a:e26e5b263ed7dc2bfccccd18da4bbcef5d867364da899c53c257c2ba9815e303b58ebd3862eb20b10d42b30b9a8b",
-      "recipients": []
+      "recipients": [
+        7891963564
+      ]
     }
   ]
 }
