@@ -10,6 +10,17 @@
       "recipients": [
         7891963564
       ]
+    },
+    {
+      "botId": "8333783241",
+      "username": "projetMyBot",
+      "folderName": "BoBot",
+      "tokenEnc": "ee0e02e28445d662b47e60c6:176d4d141ca39bc0123ddaf16eb885b0:d628e2382ed9aa6792e92b6850c3c1b2601d7155c0f22c572477959e1365c948796b15270195326f9cb629966ce0",
+      "ownerId": "7891963564",
+      "requesterId": "7891963564",
+      "status": "pending",
+      "approvedBy": null,
+      "createdAt": "2026-12-15T10:38:04.836Z"
     }
   ]
 }
